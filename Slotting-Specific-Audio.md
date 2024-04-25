@@ -107,4 +107,4 @@ unsafe extern "C" fn master_sound_win1(agent: &mut L2CAgentBase) {
     }
 }
 ```
-Keep in mind this process of specifically slotting audio will require editing every single function contained for a character; most characters average three however PT and WFT have variations in voice lines which will require more time to edit.
+Keep in mind this process of specifically slotting audio will require editing every single function contained for a character; most characters average three however PT and WFT have variations in voice lines which will require more time to edit. Once done with modifications however, the plugin can be built as any other plugin and placed within your SD card.
